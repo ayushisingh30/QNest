@@ -1,0 +1,14 @@
+spring.application.name=QNest
+
+spring.datasource.url=jdbc:postgresql://aws-0-ap-northeast-2.pooler.supabase.com:5432/postgres?sslmode=require
+spring.datasource.username=postgres.xniawdkhdznvovdnadlw
+spring.datasource.password=********
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+server.port=8081
+
+jwt.secret=*****
+jwt.expiration=86400000
