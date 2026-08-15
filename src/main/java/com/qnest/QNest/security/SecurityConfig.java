@@ -44,9 +44,20 @@ public class SecurityConfig {
                 )
 
                 .authorizeHttpRequests(auth -> auth
+
+                        // Authentication endpoints
                         .requestMatchers("/api/auth/**")
                         .permitAll()
 
+                        // Swagger / OpenAPI endpoints
+                        .requestMatchers(
+                                "/swagger-ui/**",
+                                "/swagger-ui.html",
+                                "/v3/api-docs/**"
+                        )
+                        .permitAll()
+
+                        // Everything else requires JWT
                         .anyRequest()
                         .authenticated()
                 )
